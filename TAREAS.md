@@ -15,7 +15,7 @@
 | T11 | pruebas/problema-2 | Calcular y ejecutar 10 casos del problema 2; registrar resultados. |Rosa Sánchez Espinoza|Rosasanchez23| hectorsamur25 | Integrada | https://github.com/Rosasanchez23/Proyecto-1a/pull/27 |
 | T12 | web/resultados | Agregar análisis de resultados y conclusión de ambos problemas. |Itzel Gonzalez Lozada|Itze02| 260110399-oss | Integrada | https://github.com/Rosasanchez23/Proyecto-1a/pull/29 |
 | T13 | web/estilos | Completar CSS y revisar legibilidad, enlaces e imágenes. |Alexa Lizbeth Hernández León|260110399-oss|hectorsamur25 | Integrada | https://github.com/Rosasanchez23/Proyecto-1a/pull/31|
-| T14 | docs/presentacion | Preparar presentación final y ensayar exposición de 12 minutos. |Hector Rodriguez San Roman|hectorsamur25| | Pendiente | |
+| T14 | docs/presentacion | Preparar presentación final y ensayar exposición de 12 minutos. |Hector Rodriguez San Roman|hectorsamur25| xXlvbabyXx | Integrada | https://github.com/Rosasanchez23/Proyecto-1a/pull/33 |
 | T15 | docs/portada-repo | Completar README.md con resumen, integrantes y enlaces a entregables. |Alexa Lizbeth Hernández León|260110399-oss| | Pendiente | |
 | T16 | revision/final | Revisar entrega completa, corregir pendientes y registrar revisión final. |Rosa Sánchez Espinoza|Rosasanchez23| | Pendiente | |
 
