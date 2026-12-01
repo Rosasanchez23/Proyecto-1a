@@ -17,17 +17,17 @@
 | T13 | web/estilos | Completar CSS y revisar legibilidad, enlaces e imágenes. |Alexa Lizbeth Hernández León|260110399-oss|hectorsamur25 | Integrada | https://github.com/Rosasanchez23/Proyecto-1a/pull/31|
 | T14 | docs/presentacion | Preparar presentación final y ensayar exposición de 12 minutos. |Hector Rodriguez San Roman|hectorsamur25| xXlvbabyXx | Integrada | https://github.com/Rosasanchez23/Proyecto-1a/pull/33 |
 | T15 | docs/portada-repo | Completar README.md con resumen, integrantes y enlaces a entregables. |Alexa Lizbeth Hernández León|260110399-oss|Itze02 | Integrada | https://github.com/Rosasanchez23/Proyecto-1a/pull/35 |
-| T16 | revision/final | Revisar entrega completa, corregir pendientes y registrar revisión final. |Rosa Sánchez Espinoza|Rosasanchez23| | Pendiente | |
+| T16 | revision/final | Revisar entrega completa, corregir pendientes y registrar revisión final. |Rosa Sánchez Espinoza|Rosasanchez23| xXlvbabyXx | Integrada | https://github.com/Rosasanchez23/Proyecto-1a/pull/37 |
 
 ## Información de publicación
 
-- URL de la página web:
+- URL de la página web: https://rosasanchez23.github.io/Proyecto-1a/
 - Responsable de publicación: Rosa Sánchez Espinoza
 
 ## Distribución de turnos de la exposición
 
-- Integrante 1: Hector Rodriguez San Roman
-- Integrante 2: Itzel Gonzalez Lozada
-- Integrante 3: Alexa Lizbeth Hernández León
-- Integrante 4: Rosa Sánchez Espinoza 
-- Integrante 5: Luis Enrique Alamilla Martinez
+- Integrante 1: Hector Rodriguez San Roman 1-9 
+- Integrante 2: Itzel Gonzalez Lozada 10-19
+- Integrante 3: Alexa Lizbeth Hernández León 20-26
+- Integrante 4: Rosa Sánchez Espinoza 27-29
+- Integrante 5: Luis Enrique Alamilla Martinez 30-36
