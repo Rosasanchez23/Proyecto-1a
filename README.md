@@ -15,7 +15,7 @@ Estos dos problemas están integrados dentro de un mismo menú, donde mediante o
 | Rosa Sánchez Espinoza | 260110704 | [Página](https://rosasanchez23.github.io/My-page/) |
 | Alexa Lizbeth Hernández León | 260110399 | [Página](https://github.com/260110399-oss/my-page2) |
 | Héctor Rodríguez San Román | 260110774 | [Página](https://hectorsamur25.github.io/my-page/) |
-|Luis Enrrique Alamilla Martinez | 260110496 | [Página](https://xxlvbabyxx.github.io/My-page/) |
+| Luis Enrique Alamilla Martinez | 260110496 | [Página](https://xxlvbabyxx.github.io/My-page/) |
 
 
 ##  Enlaces
