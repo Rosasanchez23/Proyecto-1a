@@ -1,6 +1,6 @@
 # Proyecto integrador
 
-## Sistema de cálculo geométrico-vectorial y evaluador de impuestos tecnológicos mediante operaciónes lógicas.##
+## Sistema de cálculo geométrico-vectorial y evaluador de impuestos tecnológicos mediante operaciónes lógicas.
 
 ## Resumen
 
@@ -20,7 +20,7 @@ Estos dos problemas están integrados dentro de un mismo menú, donde mediante o
 
 ##  Enlaces
 
-* [Página web del proyecto](https://github.com/Rosasanchez23/Proyecto-1a/blob/main/index.html)
+* [Página web del proyecto](https://rosasanchez23.github.io/Proyecto-1a/)
 * [Problemas ](./problemas/)
 * [Documentación](./docs/)
 * [Presentación](./presentacion/)
