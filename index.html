@@ -1,337 +1,230 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/estilos.css">
-    <title>Proyecto integrador explicacion</title>
+    <title>Proyecto integrador</title>
 </head>
 <body>
-<header>Proyecto integrador</header>
-    <h1>Programa de cálculo geométrico-vectorial y evaluador de impuestos tecnológicos 
-        mediante operadores lógicos.
-    </h1>
 
-    <h2>Objetivo general</h2>
-    <p>Desarrollar un sistema informático modular básico capáz de automatizar la toma 
-    de decisiones fiscales y el análisis espacial en entornos de tecnologías de
-     la información,mediante la implementación de modelos de lógica proposicional
-   para el cálculo tributario,y algoritmos de geometría analítica vectorial para la 
-    determinación de desplazamientos en un plano bidimencional. </p>
+<header class="encabezado">
+ <div class="contenedor encabezado-interno">
+  <span class="marca">Proyecto integrador</span>
+    <nav aria-label="Secciones">
+     <a href="#objetivo">Objetivo</a>
+     <a href="#planteamiento">Planteamiento</a>
+     <a href="#metodologia">Metodología</a>
+     <a href="#integrantes">Integrantes</a>
+     <a href="#resultados">Resultados</a>
+     <a href="#conclusion">Conclusión</a>
+    </nav>
+ </div>
+</header>
 
+<section class="portada">
+ <div class="contenedor">
+  <h1>Programa de cálculo geométrico-vectorial y evaluador de impuestos tecnológicos mediante operadores lógicos.</h1>
+ </div>
+</section>
 
-    
-    <main> 
-        <section id="planteamiento">
-            <h2>Planteamiento del problema</h2>
-            <p> Con el propósito de eliminar errores de cálculo manual y optimizar
-                tiempos de respuesta en sistemas informáticos,este proyecto aborda
-                la automatización de dos escenarios prácticos dentro del ámbito de
-                las TICs:la gestión fiscal en el comercio electrónico y el análisis 
-                espacial en planos bidimencionales. </p>
-             <h3>Módulo 1:Financiero-Lógico</h3>
+<main class="contenedor">
+    <section id="objetivo">
+        <h2>Objetivo general</h2>
+        <p>Desarrollar un sistema informático modular básico capáz de automatizar la toma de decisiones fiscales y el análisis espacial en entornos de tecnologías de la información,mediante la implementación de modelos de lógica proposicional para el cálculo tributario,y algoritmos de geometría analítica vectorial para la determinación de desplazamientos en un plano bidimencional. </p>
+    </section>
 
-             <p>El cálculo del costo final de los equipos informáticos está sujeto a políticas fiscales y esquemas de subsidio educativo.<br>
-                Realizar esta evaluación de forma manual genera errores humanos ya que es necesario validar simultáneamente el perfil del comprador (p) y el tipo de equipo adquirido (q). 
-                Ante esta dificultad,surge la necesidad de diseñar un módulo informático automatizado basado en lógica proposicional que evalúe ambas condiciones sin ambigüedades,
-                garantizando la asignación exacta de la exención total del 0% (p && q), el impuesto subvencionado del 8% (p ^ q) o la tarifa general del 16% (~p && ~q).
-             </p>
+    <section id="planteamiento">
+     <h2>Planteamiento del problema</h2>
+      <p> Con el propósito de eliminar errores de cálculo manual y optimizar tiempos de respuesta en sistemas informáticos,este proyecto aborda la automatización de dos escenarios prácticos dentro del ámbito de las TICs:la gestión fiscal en el comercio electrónico y el análisis espacial en planos bidimencionales. </p>
+     <h3>Módulo 1:Financiero-Lógico</h3>
+      <p>El cálculo del costo final de los equipos informáticos está sujeto a políticas fiscales y esquemas de subsidio educativo.<br> 
+        Realizar esta evaluación de forma manual genera errores humanos ya que es necesario validar simultáneamente el perfil del comprador (p) y el tipo de equipo adquirido (q). Ante esta dificultad,surge la necesidad de diseñar un módulo informático automatizado basado en lógica proposicional que evalúe ambas condiciones sin ambigüedades, garantizando la asignación exacta de la exención total del 0% (p && q), el impuesto subvencionado del 8% (p ^ q) o la tarifa general del 16% (~p && ~q). </p>
+     <h3> Módulo 2:Geométrico-Vectorial</h3>
+      <p>En el procesamiento de gráficos por computadora y en el modelado de  redes dentro del ámbito de las TICs,el dezplazamiento de elementos en una pantalla o la distancia física entre dos nodos se representan mediante coordenadas en un plano cartesiano bidimencional.<br>Calcular de manera manual la variación de posición entre un punto inicial P1(X1,Y1) y un punto final P2(X2,Y2) resulta un proceso ineficiente y propenso a errores de precisión.Por ello se requiere implementar un modulo computacional que automatice el cálculo de los incrementos en los ejes ( Δ x = x₂ - x₁) y ( Δy=Y2-Y1) y determine con exactitud la magnitud del vector resultante a distancia es igual a raíz cuadrada de incremeto de "x" al cuadrado mas el incremento de "y" al cuadrado,aplicando terorema de pitágoras.</p>
+    </section>
 
-            <h3> Módulo 2:Geométrico-Vectorial</h3>
-            <p>En el procesamiento de gráficos por computadora y en el modelado de  redes dentro del ámbito de las TICs,el dezplazamiento de elementos en una
-            pantalla o la distancia física entre dos nodos se representan mediante coordenadas en un plano cartesiano bidimencional.<br>Calcular de manera manual la 
-             variación de posición entre un punto inicial P1(X1,Y1) y un punto final P2(X2,Y2) resulta un proceso ineficiente y propenso a errores de precisión.Por ello se requiere implementar un modulo computacional que automatice el cálculo de 
-             los incrementos en los ejes ( Δ x = x₂ - x₁) y ( Δy=Y2-Y1) y determine con exactitud la magnitud del vector resultante a distancia es igual a raíz cuadrada de incremeto de "x" al cuadrado mas el incremento de "y" al cuadrado,aplicando terorema de pitágoras.</p>
-             
-             
-         </section>
-        <section id="metodologia">
-            <h2>Metodología de desarrollo del proyecto</h2>
-            <section id="metodologia">
-
-    <p>
-        Para el desarrollo del proyecto se utilizó el método de las 6D,
-        una metodología de solución de problemas que permite organizar
-        el trabajo en seis etapas: descripción del problema, definición
-        de la solución, diseño de la solución, desarrollo de la solución,
-        depuración y pruebas, y documentación. Este procedimiento permitió
-        construir los módulos financiero-lógico y geométrico-vectorial
-        de manera ordenada, desde el análisis de los requerimientos hasta
-        la comprobación de sus resultados.
-    </p>
-
-    <h3>1. Descripción del problema</h3>
-
-    <p>
-        En primer lugar, se identificaron dos situaciones que podían
-        resolverse mediante programación. La primera consiste en determinar
-        el porcentaje de impuesto aplicable a la compra de un equipo
-        informático, considerando si el comprador es estudiante acreditado
-        y si el equipo pertenece al catálogo educativo. La segunda consiste
-        en calcular la variación de posición y la distancia entre dos puntos
-        dentro de un plano cartesiano, utilizando sus coordenadas.
-    </p>
-
-    <h3>2. Definición de la solución</h3>
-
-    <p>
-        Se establecieron los datos de entrada, los procesos y los resultados
-        esperados para cada módulo.
-    </p>
-
-    <ul>
-        <li>
+    <section id="metodologia">
+     <h2>Metodología de desarrollo del proyecto</h2>
+      <p>Para el desarrollo del proyecto se utilizó el método de las 6D, una metodología de solución de problemas que permite organizar el trabajo en seis etapas: descripción del problema, definición de la solución, diseño de la solución, desarrollo de la solución, depuración y pruebas, y documentación. Este procedimiento permitió construir los módulos financiero-lógico y geométrico-vectorial de manera ordenada, desde el análisis de los requerimientos hasta la comprobación de sus resultados. </p>
+     <h3>1. Descripción del problema</h3>
+      <p>En primer lugar, se identificaron dos situaciones que podían resolverse mediante programación. La primera consiste en determinar el porcentaje de impuesto aplicable a la compra de un equipo
+informático, considerando si el comprador es estudiante acreditado y si el equipo pertenece al catálogo educativo. La segunda consiste en calcular la variación de posición y la distancia entre dos puntos dentro de un plano cartesiano, utilizando sus coordenadas. </p>
+     <h3>2. Definición de la solución</h3>
+      <p>Se establecieron los datos de entrada, los procesos y los resultados esperados para cada módulo.</p>
+        <ul>
+         <li>
             <strong>Módulo financiero-lógico:</strong>
-            recibe dos valores booleanos: si el comprador es estudiante
-            acreditado (p) y si el equipo pertenece al catálogo educativo (q).
-            Mediante proposiciones lógicas determina si corresponde una
-            exención del 0 %, un impuesto reducido del 8 % o un impuesto
-            general del 16 %.
-        </li>
-
-        <li>
+                recibe dos valores booleanos: si el comprador es estudiante
+                acreditado (p) y si el equipo pertenece al catálogo educativo (q).
+                Mediante proposiciones lógicas determina si corresponde una
+                exención del 0 %, un impuesto reducido del 8 % o un impuesto
+                general del 16 %.
+         </li>
+         <li>
             <strong>Módulo geométrico-vectorial:</strong>
-            recibe las coordenadas de dos puntos, P1(x1, y1) y P2(x2, y2).
-            Calcula los incrementos en los ejes X y Y, así como la magnitud
-            del vector resultante o distancia entre ambos puntos.
-        </li>
-    </ul>
+                recibe las coordenadas de dos puntos, P1(x1, y1) y P2(x2, y2).
+                Calcula los incrementos en los ejes X y Y, así como la magnitud
+                del vector resultante o distancia entre ambos puntos.
+         </li>
+        </ul>
 
-    <h3>3. Diseño de la solución</h3>
+        <h3>3. Diseño de la solución</h3>
+        <p> Se diseñaron los algoritmos para establecer la secuencia de operaciones de cada módulo antes de realizar la programación.</p>
+        <p>En el módulo financiero-lógico se utilizaron proposiciones atómicas, operadores lógicos y estructuras condicionales para evaluar las condiciones fiscales. En el módulo geométrico-vectorial se establecieron las fórmulas matemáticas para calcular los incrementos: </p>
+        <div class="formulas">
+            <p><strong>Incremento en X:</strong> Δx = x2 - x1</p>
+            <p><strong>Incremento en Y:</strong> Δy = y2 - y1</p>
+            <p><strong>Distancia entre los puntos:</strong></p>
+            <p>d = √((x2 - x1)² + (y2 - y1)²)</p>
+        </div>
+         <p>También se organizaron los procedimientos mediante diagramas de flujo y pseudocódigo para facilitar su implementación.</p>
+        
+        <h3>4. Desarrollo de la solución</h3>
+         <p> Una vez definidos los algoritmos, se realizó la programación de ambos módulos utilizando el lenguaje Java. Se implementaron las operaciones lógicas y matemáticas correspondientes, así como las estructuras de control necesarias para procesar los datos ingresados por el usuario. </p>
+         <p>Se incorporaron mensajes para solicitar información, mostrar los resultados obtenidos y facilitar la interacción con el programa. Asimismo, se agregaron comentarios en el código para identificar y explicar las operaciones principales.</p>
+        
+        <h3>5. Depuración y pruebas</h3>
+         <p>Después de implementar los módulos, se realizaron pruebas de ejecución para comprobar que los resultados coincidieran con las condiciones establecidas.</p>
+         <p>En el módulo financiero-lógico se verificaron las cuatro posibles combinaciones de valores de las proposiciones p y q, comprobando la aplicación correcta de los porcentajes fiscales del 0 %, 8 % y 16 %.</p>
+         <p>En el módulo geométrico-vectorial se probaron diferentes coordenadas para verificar el cálculo de los incrementos en ambos ejes y la distancia entre los puntos. También se revisaron posibles erroresen las operaciones, condiciones y captura de datos.</p>
+         <p>Cuando se identificaron inconsistencias, se realizaron las correcciones necesarias y se repitieron las pruebas para comprobar el funcionamiento de los módulos.</p>
 
-    <p>
-        Se diseñaron los algoritmos para establecer la secuencia de
-        operaciones de cada módulo antes de realizar la programación.
-    </p>
+        <h3>6. Documentación</h3>
+         <p>Finalmente, se organizó la documentación del proyecto para facilitar su comprensión, revisión y utilización. Se describieron los objetivos, el funcionamiento de cada módulo, los datos de entrada, los procedimientos matemáticos y lógicos, así como los resultados esperados.</p>
+         <p> También se integraron los archivos del proyecto en un repositorio de GitHub, organizando las actividades mediante ramas de trabajo y asignando responsables y revisores. Esto permitió mantener un registro de los avances, facilitar la colaboración entre los integrantes y dar seguimiento a las modificaciones realizadas. </p>
 
-    <p>
-        En el módulo financiero-lógico se utilizaron proposiciones atómicas,
-        operadores lógicos y estructuras condicionales para evaluar las
-        condiciones fiscales. En el módulo geométrico-vectorial se
-        establecieron las fórmulas matemáticas para calcular los incrementos:
-    </p>
+        <h4>Colaboración entre los integrantes</h4>
+         <p>El desarrollo del proyecto se realizó mediante la distribución de actividades y responsabilidades entre los integrantes del equipo. Se utilizaron ramas independientes en GitHub para organizar los archivos y trabajar en diferentes apartados del proyecto. Cada responsable desarrolló las actividades asignadas, mientras que los revisores verificaron los cambios y su correcta integración. </p>
+         <p> La comunicación y coordinación permitieron compartir avances, corregir errores y mantener organizada la estructura del repositorio. De esta manera, se favoreció el trabajo colaborativo y el cumplimiento de las actividades establecidas. </p>
+    </section>
 
-    <p>
-        <strong>Incremento en X:</strong> Δx = x2 - x1
-    </p>
+    <section id="integrantes">
+     <h2>Integrantes</h2>
+      <div class="tabla-scroll">
+       <table class="tabla-integrantes">
+        <tr class="fila-foto">
+         <td><img src="img/integrantes/rosa.jpeg" alt="Rosa Sánchez Espinoza"></td>
+         <td><img src="img/integrantes/itzel.jpeg" alt="Itzel Gonzalez Lozada"></td>
+         <td><img src="img/integrantes/alexa.jpeg" alt="Alexa Lizbeth Hernández León"></td>
+         <td><img src="img/integrantes/luis.jpeg" alt="Luis Enrique Alamilla Martinez"></td>
+         <td><img src="img/integrantes/hector.jpeg" alt="Héctor Rodríguez San Román"></td>
+        </tr>
+        <tr class="fila-nombre">
+         <td>Rosa Sánchez Espinoza</td>
+         <td>Itzel Gonzalez Lozada</td>
+         <td>Alexa Lizbeth Hernández León</td>
+         <td>Luis Enrique Alamilla Martinez</td>
+         <td>Héctor Rodríguez San Román</td>
+        </tr>
+        <tr>
+         <td>Matrícula: 260110704</td>
+         <td>Matrícula: 260110559</td>
+         <td>Matrícula: 260110399</td>
+         <td>Matrícula: 260110496</td>
+         <td>Matrícula: 260110774</td>
+        </tr>
+        <tr>
+         <td>Correo: 260110704@itsoeh.edu.mx</td>
+         <td>Correo: 260110559@itsoeh.edu.mx</td>
+         <td>Correo: 260110399@itsoeh.edu.mx</td>
+         <td>Correo: 260110496@itsoeh.edu.mx</td>
+         <td>Correo: 260110774@itsoeh.edu.mx</td>
+        </tr>
+        <tr>
+         <td><a href="https://rosasanchez23.github.io/My-page/">Rosasanchez23</a></td>
+         <td><a href="https://itze02.github.io/My_page/">Itze02</a></td>
+         <td><a href="https://260110399-oss.github.io/my-page2/">260110399-oss</a></td>
+         <td><a href="https://xxlvbabyxx.github.io/My-page/">xXlvbabyXx</a></td>
+         <td><a href="https://hectorsamur25.github.io/my-page/">hectorsamur25</a></td>
+        </tr>
+      </table>
+     </div>
+    </section>
 
-    <p>
-        <strong>Incremento en Y:</strong> Δy = y2 - y1
-    </p>
+    <section id="resultados">
+        <h2>Análisis de resultados</h2>
 
-    <p><strong>Distancia entre los puntos:</strong></p>
+        <h3>Problema 1: Módulo financiero-lógico</h3>
+        <div class="tabla-scroll">
+            <table>
+                <caption>Tabla 1. Pruebas del módulo financiero-lógico</caption>
+                <thead>
+                    <tr>
+                        <th>No.</th>
+                        <th>Precio</th>
+                        <th>p</th>
+                        <th>q</th>
+                        <th>Impuesto</th>
+                        <th>Importe del impuesto</th>
+                        <th>Total</th>
+                        <th>Coincide</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td><td>$8650</td><td>1</td><td>1</td>
+                        <td>0%</td><td>$0</td><td>$8650</td><td>Sí</td>
+                    </tr>
+                    <tr>
+                        <td>2</td><td>$13275</td><td>1</td><td>0</td>
+                        <td>8%</td><td>$1062</td><td>$14337</td><td>Sí</td>
+                    </tr>
+                    <tr>
+                        <td>3</td><td>$6890</td><td>0</td><td>0</td>
+                        <td>16%</td><td>$1102.40</td><td>$7992.40</td><td>Sí</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p>En las tres pruebas el resultado del programa coincidió con el esperado.
+            Cada caso activa una regla distinta: p ∧ q aplica la exención del 0%,
+            p ⊕ q aplica la tasa reducida del 8% y ¬p ∧ ¬q aplica la tasa general del 16%.
+            Esto confirma que la lógica proposicional se implementó correctamente en las condiciones del programa</p>
 
-    <p>
-        d = √((x2 - x1)² + (y2 - y1)²)
-    </p>
+        <h3>Problema 2: Módulo geométrico-vectorial</h3>
+        <div class="tabla-scroll">
+            <table>
+                <caption>Tabla 2. Pruebas del módulo geométrico-vectorial</caption>
+                <thead>
+                    <tr>
+                        <th>No.</th>
+                        <th>P1 (x1,y1)</th>
+                        <th>P2 (x2,y2)</th>
+                        <th>Δx = x2 - x1</th>
+                        <th>Δy = y2 - y1</th>
+                        <th>Distancia</th>
+                        <th>Coincide</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td><td>(6,2)</td><td>(-4,-10)</td>
+                        <td>-10</td><td>-12</td><td>15.62</td><td>Sí</td>
+                    </tr>
+                    <tr>
+                        <td>2</td><td>(0.005,2.3)</td><td>(-6.4,5)</td>
+                        <td>-6.005</td><td>2.2</td><td>6.40</td><td>Sí</td>
+                    </tr>
+                    <tr>
+                        <td>3</td><td>(-7,9)</td><td>(74,56.7)</td>
+                        <td>81</td><td>47.7</td><td>94</td><td>Sí</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p>Las pruebas usaron coordenadas enteras, decimales y negativas,
+        y en todas el programa calculó los incrementos Δx y Δy y la distancia con el teorema de Pitágoras.
+        Además, el programa detecta los casos especiales: puntos iguales y puntos que forman una recta vertical,
+        mostrando un mensaje en lugar de un cálculo incorrecto.</p>
+    </section>
 
-    <p>
-        También se organizaron los procedimientos mediante diagramas
-        de flujo y pseudocódigo para facilitar su implementación.
-    </p>
-
-    <h3>4. Desarrollo de la solución</h3>
-
-    <p>
-        Una vez definidos los algoritmos, se realizó la programación
-        de ambos módulos utilizando el lenguaje Java. Se implementaron
-        las operaciones lógicas y matemáticas correspondientes, así como
-        las estructuras de control necesarias para procesar los datos
-        ingresados por el usuario.
-    </p>
-
-    <p>
-        Se incorporaron mensajes para solicitar información, mostrar
-        los resultados obtenidos y facilitar la interacción con el programa.
-        Asimismo, se agregaron comentarios en el código para identificar
-        y explicar las operaciones principales.
-    </p>
-
-    <h3>5. Depuración y pruebas</h3>
-
-    <p>
-        Después de implementar los módulos, se realizaron pruebas de
-        ejecución para comprobar que los resultados coincidieran con
-        las condiciones establecidas.
-    </p>
-
-    <p>
-        En el módulo financiero-lógico se verificaron las cuatro posibles
-        combinaciones de valores de las proposiciones p y q, comprobando
-        la aplicación correcta de los porcentajes fiscales del 0 %, 8 % y 16 %.
-    </p>
-
-    <p>
-        En el módulo geométrico-vectorial se probaron diferentes coordenadas
-        para verificar el cálculo de los incrementos en ambos ejes y la
-        distancia entre los puntos. También se revisaron posibles errores
-        en las operaciones, condiciones y captura de datos.
-    </p>
-
-    <p>
-        Cuando se identificaron inconsistencias, se realizaron las
-        correcciones necesarias y se repitieron las pruebas para comprobar
-        el funcionamiento de los módulos.
-    </p>
-
-    <h3>6. Documentación</h3>
-
-    <p>
-        Finalmente, se organizó la documentación del proyecto para facilitar
-        su comprensión, revisión y utilización. Se describieron los objetivos,
-        el funcionamiento de cada módulo, los datos de entrada, los
-        procedimientos matemáticos y lógicos, así como los resultados esperados.
-    </p>
-
-    <p>
-        También se integraron los archivos del proyecto en un repositorio
-        de GitHub, organizando las actividades mediante ramas de trabajo
-        y asignando responsables y revisores. Esto permitió mantener un
-        registro de los avances, facilitar la colaboración entre los
-        integrantes y dar seguimiento a las modificaciones realizadas.
-    </p>
-
-    <h4>Colaboración entre los integrantes</h4>
-
-    <p>
-        El desarrollo del proyecto se realizó mediante la distribución
-        de actividades y responsabilidades entre los integrantes del equipo.
-        Se utilizaron ramas independientes en GitHub para organizar los
-        archivos y trabajar en diferentes apartados del proyecto. Cada
-        responsable desarrolló las actividades asignadas, mientras que
-        los revisores verificaron los cambios y su correcta integración.
-    </p>
-
-    <p>
-        La comunicación y coordinación permitieron compartir avances,
-        corregir errores y mantener organizada la estructura del repositorio.
-        De esta manera, se favoreció el trabajo colaborativo y el cumplimiento
-        de las actividades establecidas.
-    </p>
-
-        </section>
-
-
-        <section id="integrantes">
-            <h2>Integrantes</h2>
- <table border="1" cellpadding="8" align="center">
-  <tr align="center">
-  <td bgcolor="#e2e8f0"><img src="img/integrantes/rosa.jpeg" alt="Rosa Sánchez Espinoza" width="120" style="border-radius:50%"></td>
-  <td bgcolor="#e2e8f0"><img src="img/integrantes/itzel.jpeg" alt="Itzel Gonzalez Lozada" width="120" style="border-radius:50%"></td>
-  <td bgcolor="#e2e8f0"><img src="img/integrantes/alexa.jpeg" alt="Alexa Lizbeth Hernández León" width="120" style="border-radius:50%"></td>
-  <td bgcolor="#e2e8f0"><img src="img/integrantes/luis.jpeg" alt="Luis Enrique Alamilla Martinez" width="120" style="border-radius:50%"></td>
-  <td bgcolor="#e2e8f0"><img src="img/integrantes/hector.jpeg" alt="Héctor Rodríguez San Román" width="120" style="border-radius:50%"></td>
-  </tr>
-  <tr align="center">
-  <td bgcolor="#bfdbfe"><b>Rosa Sánchez Espinoza</b></td>
-  <td bgcolor="#bfdbfe"><b>Itzel Gonzalez Lozada</b></td>
-  <td bgcolor="#bfdbfe"><b>Alexa Lizbeth Hernández León</b></td>
-  <td bgcolor="#bfdbfe"><b>Luis Enrique Alamilla Martinez</b></td>
-  <td bgcolor="#bfdbfe"><b>Héctor Rodríguez San Román</b></td>
- </tr>
-  <tr align="center" bgcolor="#f1f5f9">
-  <td>Matrícula: 260110704</td>
-  <td>Matrícula: 260110559</td>
-  <td>Matrícula: 260110399</td>
-  <td>Matrícula: 260110496</td>
-  <td>Matrícula: 260110774</td>
-</tr>
-<tr align="center" bgcolor="#f1f5f9">
-  <td><a href="https://rosasanchez23.github.io/My-page/">Rosasanchez23</a></td>
-  <td><a href="https://itze02.github.io/My_page/">Itze02</a></td>
-  <td><a href="https://260110399-oss.github.io/my-page2/">260110399-oss</a></td>
-  <td><a href="https://xxlvbabyxx.github.io/My-page/">xXlvbabyXx</a></td>
-  <td><a href="https://hectorsamur25.github.io/my-page/">hectorsamur25</a></td>
-</tr>
-</table>
-        </section>
-
-
-        <section id="resultados">
-            <h2>Resultados</h2>
-            <h2>Análisis de resultados</h2>
-            <h3>Problema 1: Módulo financiero-lógico</h3>
-            <table border="1">
-    <caption>Tabla 1. Pruebas del módulo financiero-lógico</caption>
-    <thead>
-      <tr>
-        <th>No.</th>
-        <th>Precio</th>
-        <th>p</th>
-        <th>q</th>
-        <th>Impuesto</th>
-        <th>Importe del impuesto</th>
-        <th>Total</th>
-        <th>Coincide</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>1</td><td>$8650</td><td>1</td><td>1</td>
-        <td>0%</td><td>$0</td><td>$8650</td><td>Sí</td>
-      </tr>
-      <tr>
-        <td>2</td><td>$13275</td><td>1</td><td>0</td>
-        <td>8%</td><td>$1062</td><td>$14337</td><td>Sí</td>
-      </tr>
-      <tr>
-        <td>3</td><td>$6890</td><td>0</td><td>0</td>
-        <td>16%</td><td>$1102.40</td><td>$7992.40</td><td>Sí</td>
-      </tr>
-    </tbody>
-  </table>
-            <p>En las tres pruebas el resultado del programa coincidió con el esperado. 
-                Cada caso activa una regla distinta: p ∧ q aplica la exención del 0%, 
-                p ⊕ q aplica la tasa reducida del 8% y ¬p ∧ ¬q aplica la tasa general del 16%. 
-                Esto confirma que la lógica proposicional se implementó correctamente en las condiciones del programa</p>
-
-         <h3>Problema 2: Módulo geométrico-vectorial</h3>
-          <table border="1">
-    <caption>Tabla 2. Pruebas del módulo geométrico-vectorial</caption>
-    <thead>
-      <tr>
-        <th>No.</th>
-        <th>P1 (x1,y1)</th>
-        <th>P2 (x2,y2)</th>
-        <th>Δx = x2 - x1</th>
-        <th>Δy = y2 - y1</th>
-        <th>Distancia</th>
-        <th>Coincide</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>1</td><td>(6,2)</td><td>(-4,-10)</td>
-        <td>-10</td><td>-12</td><td>15.62</td><td>Sí</td>
-      </tr>
-      <tr>
-        <td>2</td><td>(0.005,2.3)</td><td>(-6.4,5)</td>
-        <td>-6.005</td><td>2.2</td><td>6.40</td><td>Sí</td>
-      </tr>
-      <tr>
-        <td>3</td><td>(-7,9)</td><td>(74,56.7)</td>
-        <td>81</td><td>47.7</td><td>94</td><td>Sí</td>
-      </tr>
-    </tbody>
-  </table>
-                
-            <p>Las pruebas usaron coordenadas enteras, decimales y negativas, 
-            y en todas el programa calculó los incrementos Δx y Δy y la distancia con el teorema de Pitágoras.
-            Además, el programa detecta los casos especiales: puntos iguales y puntos que forman una recta vertical,
-            mostrando un mensaje en lugar de un cálculo incorrecto.</p>
-
-            <h2>Conclución</h2>
-
-            <p>Las pruebas confirmaron que ambos módulos funcionan correctamente. 
-            El módulo financiero aplica la tasa correcta según las condiciones p y q usando lógica proposicional, 
-            y el módulo geométrico calcula los incrementos y la distancia con el teorema de Pitágoras.
-            El proyecto integró conocimientos de programación, matemáticas discretas y cálculo diferencial,
-            y mostró la importancia de la precisión en los cálculos fiscales. 
-            En conjunto se obtuvo una herramienta funcional, con validación de datos de entrada, 
-            que combina conocimientos técnicos con responsabilidad profesional.</p>
-            
-        </section>
-    </main>
+    <section id="conclusion">
+     <h2>Conclusión</h2>
+     <div class="conclusion-caja">
+      <p>Las pruebas confirmaron que ambos módulos funcionan correctamente. El módulo financiero aplica la tasa correcta según las condiciones p y q usando lógica proposicional, y el módulo geométrico calcula los incrementos y la distancia con el teorema de Pitágoras. El proyecto integró conocimientos de programación, matemáticas discretas y cálculo diferencial, y mostró la importancia de la precisión en los cálculos fiscales. En conjunto se obtuvo una herramienta funcional, con validación de datos de entrada, que combina conocimientos técnicos con responsabilidad profesional.</p>
+     </div>
+    </section>
+</main>
 </body>
 </html>
